@@ -1,5 +1,5 @@
-# 可选依赖：仅“OCR 兜底”需要，主通道 uiautomator dump 不需要这些
-# 未安装也能正常跑；装不上（如 Python 3.14 暂无 onnxruntime 轮子）忽略即可
+# OCR 是主通道（截图 + RapidOCR），三项都需要
+# 若 onnxruntime 装不上（旧提示：某些 Python 版本暂无轮子），换 3.10～3.12
 opencv-python
 numpy
 rapidocr-onnxruntime

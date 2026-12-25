@@ -7,3 +7,6 @@ __pycache__/
 *.png
 *.jpg
 *.jpeg
+
+# 静音兜底状态文件
+mute_state.json

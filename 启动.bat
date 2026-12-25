@@ -34,9 +34,11 @@ echo.
 
 %PY% -c "import cv2, numpy, rapidocr_onnxruntime" >nul 2>&1
 if errorlevel 1 (
-    echo [提示] 未安装 OCR 兜底依赖，主通道 uiautomator 仍可正常运行。
-    echo        如需 WebView 广告的兜底识别，执行：pip install -r requirements.txt
+    echo [错误] 未安装 OCR 依赖（OCR 是主通道，缺了无法运行）。
+    echo        请执行：pip install -r requirements.txt
     echo.
+    pause
+    exit /b 1
 )
 
 echo [启动] qishui_auto.py
